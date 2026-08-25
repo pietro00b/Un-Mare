@@ -1,5 +1,11 @@
 # Audio
 
-Le registrazioni audio (.wav) del brano sono ospitate su Mega, per non appesantire il repository:
+Le varie fasi (.wav) del lavoro sono caricate in questa cartella:
 
-👉 [Ascolta le versioni audio di Un Mare](https://mega.nz/folder/trl1DJQD#IUzRp37Xvp70Xevib5CkLQ)
+LEGGERE il file "README.txt" presente dentro la cartella per orientarsi.
+
+👉  (https://mega.nz/folder/trl1DJQD#IUzRp37Xvp70Xevib5CkLQ)
+
+Le fasi significative del lavoro saranno caricate su Zenodo.
+
+qui: ... link ...
