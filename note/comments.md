@@ -1,4 +1,4 @@
-#COMMENTI GENERALI SUL BRANO
+COMMENTI GENERALI SUL BRANO
 
 Il brano è un primo approccio al live electronics e si pone l'obiettivo di esplorare in maniera libera questo sistema basato su pochi mezzi e poca elaborazione elettronica. 
 Ritengo che i pochi mezzi messi in campo siano una scelta vincente poiché permettono di concentrarsi su pochi elementi ed approfondirli.
